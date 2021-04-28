@@ -1,0 +1,8 @@
+Welcome to the project-mushroom-data-classification wiki!
+
+References:
+
+1. Unambiguous identification of fungi: where do we stand and how accurate and precise is fungal DNA barcoding?
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7353689/
+
