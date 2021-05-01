@@ -11,5 +11,6 @@
 
 ### Summary
 * PCA over all features shows that variance is spread through many features
+* Synthetic data engine algorithm is complete and ready to use
 * Worked on slides
 
