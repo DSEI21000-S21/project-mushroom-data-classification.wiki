@@ -1,8 +1,3 @@
-# First Week Progress
-
-
-
-
 ## Meeting on 04/06/2021
 
 ### Summary
@@ -64,23 +59,6 @@ THIRD WEEK
 ### Summary
 * PCA over all features shows that variance is spread through many features
 * Worked on slides
-
-FOURTH WEEK
-
-## Meeting on 04/29/2021
-
-### Summary
-* Double checked Agaricus raw data set
-
-### Goals for next meeting
-* Create a wiki and a readme for our Github
-* Create a page on our wiki that has the summary of our work for the last month
-
-## Meeting on 04/30/2021
-
-### Summary
-* Double checked Lepiota raw data set
-* Organize the files on Github (create code and data folders)
 
 
 
