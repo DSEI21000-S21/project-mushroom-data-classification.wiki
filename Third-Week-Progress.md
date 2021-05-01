@@ -1,3 +1,9 @@
+## Meeting on 04/19/2021
+
+### Summary
+* Went over tabulated datasets 
+* Prepared slides for second-week progress presentation
+
 ### Goals for next meeting
 * Upload tabulated datasets to Github
 
