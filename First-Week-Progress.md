@@ -27,5 +27,7 @@
 * Tabulate data from the book into csv files
 * Finish up slides for the first presentation
 
-
+# Overall Progress
+* Classification of poisonous/edible was completed, Logistic Regression and Random Forest Classifiers had a testing accuracy of 100%
+* 2D and 3D PCA show that there are at least five well-defined clusters
 
