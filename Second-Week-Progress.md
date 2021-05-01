@@ -11,3 +11,7 @@
 ### Goals for next meeting
 * Tabulate Agaricus (Rodrigo)
 * Tabulate Lepiota (Robert/Iman)
+
+# Overall Progress
+* Approaches beyond edibility classification were outlined
+* A synthetic dataset with species included would allow us to attempt a model that predicts the specie/genus of the samples in the original dataset
