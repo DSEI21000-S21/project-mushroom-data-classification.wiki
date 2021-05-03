@@ -18,3 +18,11 @@
 ### Summary 
 * searched for missing data values for completed raw dataset
 * Discussed moving forward with looking into a combination of supervised and unsupervised learning algorithms. 
+
+## Meeting on 05/03/2021
+### Summary
+* Reviewed agglomerative and hierarchical clustering results, will individually review clustering videos and discuss next steps
+* Reviewed synthetic data creation. Decided on three different sizes of synthetic data sets
+* Evaluated github organization
+* Assigned three semi-structured algorithms: Labeled propagation (Robert), Labeled spreading (Rodrigo), self training (Iman)
+* Scheduled meeting before presentation for updating slides
