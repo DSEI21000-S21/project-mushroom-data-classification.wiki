@@ -12,3 +12,9 @@
 ### Summary
 * Double checked Lepiota raw data set
 * Organize the files on Github (create code and data folders)
+
+## Meeting on 05/01/2021
+
+### Summary 
+* searched for missing data values for completed raw dataset
+* Discussed moving forward with looking into a combination of supervised and unsupervised learning algorithms. 
